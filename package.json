@@ -20,6 +20,23 @@
   ],
   "main": "./out/extension.js",
   "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "pixelCodePet",
+          "title": "Pixel Code Pet",
+          "icon": "media/pet-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "pixelCodePet": [
+        {
+          "id": "pixelCodePet.panel",
+          "name": "Pet"
+        }
+      ]
+    },
     "commands": [
       {
         "command": "pixelCodePet.openPanel",
