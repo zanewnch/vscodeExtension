@@ -1,0 +1,58 @@
+{
+  "name": "pixel-code-pet",
+  "displayName": "Pixel Code Pet",
+  "description": "Raise a pixel pet while coding in VS Code.",
+  "version": "0.0.1",
+  "publisher": "local-dev",
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:pixelCodePet.openPanel",
+    "onCommand:pixelCodePet.feed",
+    "onCommand:pixelCodePet.play",
+    "onCommand:pixelCodePet.rest",
+    "onCommand:pixelCodePet.rename"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "pixelCodePet.openPanel",
+        "title": "Pet: Open Panel"
+      },
+      {
+        "command": "pixelCodePet.feed",
+        "title": "Pet: Feed"
+      },
+      {
+        "command": "pixelCodePet.play",
+        "title": "Pet: Play"
+      },
+      {
+        "command": "pixelCodePet.rest",
+        "title": "Pet: Rest"
+      },
+      {
+        "command": "pixelCodePet.rename",
+        "title": "Pet: Rename"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "vitest run",
+    "package": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/vscode": "^1.101.0",
+    "typescript": "^5.5.3",
+    "vitest": "^1.6.0"
+  }
+}
