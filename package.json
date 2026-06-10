@@ -1,7 +1,7 @@
 {
-  "name": "pixel-code-pet",
-  "displayName": "Pixel Code Pet",
-  "description": "Raise a pixel pet while coding in VS Code.",
+  "name": "slack-work-flow",
+  "displayName": "SlackWorkFlow",
+  "description": "Raise a pixel pet while slacking off in VS Code.",
   "version": "0.0.1",
   "publisher": "local-dev",
   "engines": {
@@ -24,7 +24,7 @@
       "activitybar": [
         {
           "id": "pixelCodePet",
-          "title": "Pixel Code Pet",
+          "title": "SlackWorkFlow",
           "icon": "media/pet-icon.svg"
         }
       ]

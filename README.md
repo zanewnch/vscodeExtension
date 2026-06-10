@@ -1,6 +1,6 @@
-# Pixel Code Pet
+# SlackWorkFlow
 
-Raise a pixel cat while coding in VS Code.
+Raise a pixel cat while slacking off in VS Code.
 
 The first version includes:
 
@@ -19,7 +19,7 @@ npm run compile
 
 Press `F5` in VS Code to open an Extension Development Host.
 
-In the Extension Development Host, open the activity bar item named `Pixel Code Pet` or run `Pet: Open Panel`.
+In the Extension Development Host, open the activity bar item named `SlackWorkFlow` or run `Pet: Open Panel`.
 
 ## Commands
 
